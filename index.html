@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,6 +11,84 @@
 </style>
 <style>
 .lab-intro{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 20px;margin-bottom:16px;border:1px solid color-mix(in srgb,var(--violet),var(--line) 55%);border-radius:16px;background:linear-gradient(115deg,color-mix(in srgb,var(--violet),transparent 91%),color-mix(in srgb,var(--mint),transparent 94%))}.lab-intro p{margin:0;color:var(--muted);font-size:12px}.lab-badge{white-space:nowrap}.lab-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:14px}.lab-card{padding:20px;min-width:0}.lab-card h3{margin:5px 0 12px;font-size:16px}.lab-card p{font-size:12px;color:var(--muted)}.lab-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.lab-toolbar input,.lab-toolbar select,.lab-form input,.lab-form select{min-width:0;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--text);padding:9px 10px;font:12px system-ui}.lab-toolbar input{flex:1}.lab-table-wrap{overflow:auto}.lab-table{width:100%;border-collapse:collapse;font-size:11px}.lab-table th{text-align:left;color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:.1em;padding:8px;border-bottom:1px solid var(--line)}.lab-table td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:middle}.lab-table td:first-child{font-weight:700}.lab-table select{max-width:118px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--text);padding:6px;font-size:10px}.priority{font-size:9px;font-weight:800}.priority.High{color:#e28b78}.priority.Medium{color:#d99d48}.priority.Low{color:var(--mint)}.lab-btn{border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--text);padding:6px 9px;cursor:pointer;font-size:10px;font-weight:750}.lab-btn:hover{border-color:var(--mint);color:var(--mint)}.lab-btn:disabled{opacity:.5;cursor:not-allowed}.lab-form{display:grid;grid-template-columns:1.4fr .7fr .7fr auto;gap:8px;margin-top:12px}.lab-state{display:inline-block;border-radius:99px;padding:4px 7px;font-size:9px;font-weight:750;white-space:nowrap;background:color-mix(in srgb,var(--blue),transparent 88%);color:var(--blue)}.lab-state.done{background:color-mix(in srgb,var(--mint),transparent 87%);color:var(--mint)}.lab-state.wait{background:color-mix(in srgb,#e2a94e,transparent 86%);color:#b1791d}.stack-list{display:grid;gap:9px}.stack-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px;border:1px solid var(--line);border-radius:11px;background:color-mix(in srgb,var(--panel2),transparent 20%)}.stack-row b{display:block;font-size:11px}.stack-row small{display:block;color:var(--muted);font-size:9px}.row-actions{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:flex-end}.health-bars{display:grid;grid-template-columns:repeat(4,1fr);align-items:end;gap:12px;height:142px;padding:12px 4px 0;border-bottom:1px solid var(--line)}.health-col{display:flex;height:100%;flex-direction:column;justify-content:end;align-items:center;gap:6px}.health-value{font-size:9px;color:var(--muted)}.health-bar{width:min(34px,65%);height:var(--bar);min-height:5px;border-radius:7px 7px 2px 2px;background:linear-gradient(0deg,var(--blue),var(--mint));transition:height .35s}.health-label{font-size:9px;color:var(--muted);text-align:center}.ai-demo{display:flex;flex-direction:column;min-height:100%}.ai-reply{min-height:74px;padding:12px;border:1px solid var(--line);border-radius:11px;background:color-mix(in srgb,var(--panel2),transparent 14%);color:var(--muted);font-size:12px}.ai-ask{display:flex;gap:7px;margin-top:9px}.ai-ask input{min-width:0;flex:1;border:1px solid var(--line);border-radius:9px;padding:10px;background:var(--panel2);color:var(--text);font:12px system-ui}.ai-meter{margin-top:auto;padding-top:16px}.meter-track{height:7px;border-radius:9px;background:var(--line);overflow:hidden}.meter-fill{width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--mint),var(--blue));transition:width .3s}.small-note{font-size:9px!important}.lab-reset{margin-left:auto}.lab-empty{padding:18px;color:var(--muted);text-align:center;font-size:12px}@media(max-width:850px){.lab-grid{grid-template-columns:1fr}.lab-form{grid-template-columns:1fr 1fr}.lab-form input{grid-column:1/-1}}@media(max-width:560px){.lab-intro{display:block}.lab-badge{margin-top:10px}.lab-toolbar>*{flex:1}.lab-form{grid-template-columns:1fr}.lab-form input{grid-column:auto}.stack-row{align-items:flex-start}}
+</style>
+<style>.nx-onboarding-welcome {
+  width: min(92vw, 520px);
+  max-width: none;
+  border: 1px solid rgba(134, 180, 255, 0.3);
+  border-radius: 24px;
+  padding: 0;
+  color: #f5f8ff;
+  background: linear-gradient(145deg, rgba(16, 29, 51, 0.98), rgba(24, 22, 56, 0.97));
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.5), 0 0 48px rgba(66, 200, 255, 0.08);
+}
+.nx-onboarding-welcome::backdrop { background: rgba(4, 10, 20, 0.7); backdrop-filter: blur(10px); }
+.nx-welcome-body { padding: clamp(24px, 5vw, 38px); }
+.nx-welcome-eyebrow, .nx-tutorial-kicker { color: #78e4e7; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.17em; text-transform: uppercase; }
+.nx-onboarding-welcome h2 { margin: 14px 0 10px; font-size: clamp(1.7rem, 5vw, 2.25rem); letter-spacing: -0.04em; }
+.nx-onboarding-welcome p { margin: 0; color: #b8c5dc; line-height: 1.65; }
+.nx-welcome-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.nx-tutorial-button { min-height: 42px; border: 1px solid rgba(137, 180, 224, 0.28); border-radius: 999px; padding: 0 16px; color: #e7efff; background: rgba(255, 255, 255, 0.055); font: inherit; font-size: 0.82rem; font-weight: 700; cursor: pointer; transition: transform 160ms ease, border-color 160ms ease, background 160ms ease; }
+.nx-tutorial-button:hover { transform: translateY(-1px); border-color: rgba(112, 228, 230, 0.65); background: rgba(89, 213, 221, 0.12); }
+.nx-tutorial-button:focus-visible, .nx-tutorial-replay:focus-visible { outline: 3px solid #76e5e5; outline-offset: 3px; }
+.nx-tutorial-button.primary { border-color: transparent; color: #081b28; background: linear-gradient(120deg, #72e1d6, #7bc9ff); }
+.nx-tutorial-button.quiet { color: #bdc8db; background: transparent; }
+.nx-tutorial-replay { min-height: 36px; border: 1px solid rgba(137, 180, 224, 0.25); border-radius: 999px; padding: 0 12px; color: #cbd8eb; background: rgba(255, 255, 255, 0.035); font: inherit; font-size: 0.72rem; font-weight: 700; cursor: pointer; }
+.nx-tutorial-spotlight { position: fixed; z-index: 1200; pointer-events: none; border: 1px solid rgba(116, 238, 236, 0.96); border-radius: 15px; background: rgba(73, 200, 219, 0.055); box-shadow: 0 0 0 9999px rgba(3, 9, 19, 0.68), 0 0 30px rgba(82, 224, 234, 0.24), inset 0 0 18px rgba(93, 209, 223, 0.07); transition: left 220ms ease, top 220ms ease, width 220ms ease, height 220ms ease; }
+.nx-tutorial-panel { position: fixed; z-index: 1201; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); width: min(92vw, 480px); max-height: min(46vh, 340px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: rgba(120, 212, 224, 0.3) transparent; transform: translateX(-50%); border: 1px solid rgba(132, 179, 232, 0.3); border-radius: 20px; padding: 18px 20px 16px; color: #eff5ff; background: linear-gradient(145deg, rgba(12, 25, 44, 0.97), rgba(25, 23, 55, 0.97)); box-shadow: 0 20px 70px rgba(0, 0, 0, 0.45); backdrop-filter: blur(18px); }
+.nx-tutorial-panel::-webkit-scrollbar { width: 4px; }
+.nx-tutorial-panel::-webkit-scrollbar-thumb { border-radius: 4px; background: rgba(120, 212, 224, 0.3); }
+.nx-tutorial-panel[hidden], .nx-tutorial-spotlight[hidden] { display: none; }
+.nx-tutorial-panel h2 { margin: 7px 0 6px; font-size: 1.12rem; letter-spacing: -0.02em; }
+.nx-tutorial-panel p { margin: 0; color: #bdc9dc; font-size: 0.82rem; line-height: 1.55; }
+.nx-tutorial-action { display: block; margin-top: 8px !important; color: #83dfdf !important; }
+.nx-tutorial-meter { height: 3px; margin: 13px 0 14px; overflow: hidden; border-radius: 99px; background: rgba(255, 255, 255, 0.1); }
+.nx-tutorial-meter span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #67e0d4, #7d9eff); transition: width 180ms ease; }
+.nx-tutorial-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.nx-tutorial-count { color: #98a9c4; font-size: 0.7rem; font-variant-numeric: tabular-nums; }
+.nx-tutorial-controls { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 7px; }
+.nx-tutorial-controls .nx-tutorial-button { min-height: 34px; padding: 0 11px; font-size: 0.72rem; }
+.nx-command-dialog { width: min(92vw, 560px); max-width: none; margin: 14vh auto 0; border: 1px solid rgba(134, 180, 255, 0.3); border-radius: 22px; padding: 12px; color: #f5f8ff; background: linear-gradient(145deg, rgba(14, 28, 49, 0.98), rgba(27, 23, 58, 0.98)); box-shadow: 0 30px 100px rgba(0, 0, 0, 0.55); }
+.nx-command-dialog::backdrop { background: rgba(3, 8, 17, 0.7); backdrop-filter: blur(8px); }
+.nx-command-search { display: flex; gap: 10px; align-items: center; padding: 5px 8px 11px; border-bottom: 1px solid rgba(148, 177, 220, 0.15); }
+.nx-command-search input { width: 100%; min-height: 44px; border: 0; outline: none; color: #f4f8ff; background: transparent; font: inherit; }
+.nx-command-search input::placeholder { color: #8798b2; }
+.nx-command-list { display: grid; gap: 4px; max-height: min(55vh, 440px); overflow-y: auto; padding-top: 8px; }
+.nx-command-option { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; border: 1px solid transparent; border-radius: 12px; padding: 10px 12px; color: #e9f0ff; background: transparent; text-align: left; font: inherit; cursor: pointer; }
+.nx-command-option:hover, .nx-command-option:focus-visible { border-color: rgba(106, 224, 223, 0.22); background: rgba(100, 206, 221, 0.1); outline: none; }
+.nx-command-option small { display: block; margin-top: 3px; color: #91a1bb; font-size: 0.7rem; }
+.nx-command-option kbd { border: 1px solid rgba(159, 180, 213, 0.2); border-radius: 6px; padding: 2px 6px; color: #9db2cd; font: 0.65rem ui-monospace, monospace; }
+.nx-command-empty { margin: 8px 12px; color: #aab8ce; font-size: 0.8rem; }
+.nx-command-trigger { min-height: 36px; border: 1px solid rgba(137, 180, 224, 0.25); border-radius: 999px; padding: 0 11px; color: #cbd8eb; background: rgba(255, 255, 255, 0.035); font: inherit; font-size: 0.7rem; font-weight: 700; cursor: pointer; }
+.nx-network-wallpaper { position: fixed; z-index: 0; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.14; mix-blend-mode: screen; }
+.nx-network-active main.shell, .nx-network-active footer { position: relative; z-index: 1; }
+@media (max-width: 680px) {
+  .nx-tutorial-replay { display: none; }
+  .nx-command-trigger { display: none; }
+  .nx-tutorial-panel { bottom: max(10px, env(safe-area-inset-bottom)); width: calc(100vw - 20px); max-height: 42vh; padding: 14px; }
+  .nx-tutorial-controls { width: 100%; }
+  .nx-tutorial-controls .nx-tutorial-button { flex: 1 1 auto; }
+  .nx-welcome-actions > * { flex: 1 1 130px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nx-tutorial-button, .nx-tutorial-spotlight, .nx-tutorial-meter span { transition: none; }
+}
+
+.nav :is(.nx-command-trigger,.nx-tutorial-replay),.nx-menu{color:var(--text)}
+.nx-menu summary,.nx-menu button{cursor:pointer;font:600 14px system-ui;padding:12px}
+.nx-menu nav{position:absolute;right:2vw;top:100%;display:grid;width:min(94vw,310px);max-height:72dvh;overflow:auto;border-radius:16px;background:var(--bg);box-shadow:0 16px 50px #06133544}
+.nx-menu button{background:none;border:0;color:inherit;text-align:left}
+.nx-menu button:hover{background:#647cff29}
+.nx-orb{position:fixed;bottom:12px;right:12px;border-radius:50%;width:46px;height:46px;background:radial-gradient(circle at 30% 20%,#96fcff,#5840bc 80%);color:#061232;font-weight:900;border:1px solid white;z-index:8;animation:nxPulse 3s infinite alternate}
+@keyframes nxPulse{to{box-shadow:0 0 24px #596bff88}}
+.nx-network-wallpaper{mix-blend-mode:normal;opacity:.32}
+.video-dialog{width:min(94vw,115dvh);max-height:94dvh}
+.lab-grid>*,.lab-form>*,.lab-toolbar>*,.ai-ask>*{min-width:0;max-width:100%}
+.lab-table-wrap{overflow:auto}
+.lab-table td{overflow-wrap:anywhere}
+@media(max-width:1120px){.top-inner .nav{display:none}.top-inner{display:flex;justify-content:space-between;flex-wrap:nowrap}}
+@media(max-width:600px){.lab-form,.lab-toolbar,.ai-ask,.lab-intro{display:grid!important;grid-template-columns:minmax(0,1fr)!important}.shell{width:calc(100% - 28px)}.hero h1{font-size:clamp(32px,10vw,56px)}.nx-menu summary{padding:6px}.nx-tutorial-panel{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.nx-orb{animation:none}}
 </style>
 </head>
 <body>
@@ -61,5 +139,329 @@ const dialog=document.querySelector('#videoDialog'),video=document.querySelector
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.addEventListener('pointermove',event=>{document.documentElement.style.setProperty('--mx',((event.clientX/innerWidth-.5)*12).toFixed(1)+'px');document.documentElement.style.setProperty('--my',((event.clientY/innerHeight-.5)*12).toFixed(1)+'px')},{passive:true})}
 })();
 </script>
+<script>(() => {
+  const preferenceKey = 'nexora-public-onboarding-v1';
+  const networkCanvas = document.createElement('canvas');
+  networkCanvas.className = 'nx-network-wallpaper';
+  networkCanvas.setAttribute('aria-hidden', 'true');
+  document.body.prepend(networkCanvas);
+  document.body.classList.add('nx-network-active');
+  const networkContext = networkCanvas.getContext('2d', { alpha: true });
+  const networkMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const networkPointer = { x: 0, y: 0 };
+  let networkFrame = 0;
+  let networkRaf = 0;
+  let networkWidth = window.innerWidth;
+  let networkHeight = window.innerHeight;
+  const networkPoints = Array.from({ length: 34 }, (_, index) => ({
+    x: ((index * 89) % 101) / 101,
+    y: ((index * 47 + 13) % 97) / 97,
+    vx: (((index * 17) % 7) - 3) * 0.000035,
+    vy: (((index * 11) % 5) - 2) * 0.000035,
+    radius: index % 7 === 0 ? 1.7 : 1.05
+  }));
+  function drawNetwork() {
+    if (!networkContext) return;
+    networkContext.clearRect(0, 0, networkWidth, networkHeight);
+    const points = networkPoints.map(point => ({
+      x: point.x * networkWidth + networkPointer.x * 10,
+      y: point.y * networkHeight + networkPointer.y * 10
+    }));
+    for (let index = 0; index < points.length; index += 1) {
+      for (let next = index + 1; next < points.length; next += 1) {
+        const dx = points[index].x - points[next].x;
+        const dy = points[index].y - points[next].y;
+        const distance = Math.hypot(dx, dy);
+        if (distance > 154) continue;
+        networkContext.strokeStyle = `rgba(100, 207, 237, ${(1 - distance / 154) * 0.5})`;
+        networkContext.lineWidth = 0.7;
+        networkContext.beginPath();
+        networkContext.moveTo(points[index].x, points[index].y);
+        networkContext.lineTo(points[next].x, points[next].y);
+        networkContext.stroke();
+      }
+      networkContext.fillStyle = index % 5 === 0 ? 'rgba(163, 135, 255, .78)' : 'rgba(107, 226, 236, .82)';
+      networkContext.beginPath();
+      networkContext.arc(points[index].x, points[index].y, networkPoints[index].radius, 0, Math.PI * 2);
+      networkContext.fill();
+    }
+  }
+  function animateNetwork() {
+    networkFrame += 1;
+    if (!networkMotion.matches && networkFrame % 2 === 0) {
+      networkPoints.forEach(point => {
+        point.x += point.vx;
+        point.y += point.vy;
+        if (point.x < 0 || point.x > 1) point.vx *= -1;
+        if (point.y < 0 || point.y > 1) point.vy *= -1;
+      });
+    }
+    if (networkFrame % 2 === 0) drawNetwork();
+    if (!networkMotion.matches && !document.hidden) networkRaf = window.requestAnimationFrame(animateNetwork);
+  }
+  function resizeNetwork() {
+    networkWidth = window.innerWidth;
+    networkHeight = window.innerHeight;
+    networkCanvas.width = networkWidth;
+    networkCanvas.height = networkHeight;
+    drawNetwork();
+  }
+  resizeNetwork();
+  if (!networkMotion.matches) networkRaf = window.requestAnimationFrame(animateNetwork);
+  window.addEventListener('resize', resizeNetwork, { passive: true });
+  window.addEventListener('pointermove', event => {
+    networkPointer.x = event.clientX / Math.max(1, networkWidth) - 0.5;
+    networkPointer.y = event.clientY / Math.max(1, networkHeight) - 0.5;
+    
+  }, { passive: true });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) window.cancelAnimationFrame(networkRaf);
+    else if (!networkMotion.matches) networkRaf = window.requestAnimationFrame(animateNetwork);
+  });
+  networkMotion.addEventListener?.('change', () => {
+    window.cancelAnimationFrame(networkRaf);
+    if (networkMotion.matches) drawNetwork();
+    else networkRaf = window.requestAnimationFrame(animateNetwork);
+  });
+  const steps = [
+    { title: 'Command Center', target: '.snapshot', purpose: 'The authenticated Command Center brings the key operational signals into one starting view. This public page previews that story with synthetic counts.', why: 'Operators can orient quickly before opening a work queue.', action: 'Try it: scan the KPI strip, then continue.' },
+    { title: 'Service Desk', target: '#ticketForm', purpose: 'Service Desk creates and tracks requests with status, category and priority.', why: 'Consistent intake makes ownership and progress easier to follow.', action: 'Try it: add a fictional request, then search for its subject.' },
+    {title:'Manage status',target:'#ticketRows',purpose:'Keep handoffs visible.',why:'Status drives the health chart.',action:'Change a sample status and compare the chart.'},
+    { title: 'Integration Hub', target: '#integrationRows', purpose: 'The authenticated hub stages typed requests and tracks bounded retry or dead-letter state.', why: 'Idempotency and visible failures make automated delivery safer to operate.', action: 'Try it: simulate a retry. The result stays in this browser.' },
+    {title:'Retry limits',target:'#integrationRows > :last-child',purpose:'Repeated failure stops delivery.',why:'Dead letters need operator review.',action:'Requeue the last sample to simulate recovery.'},
+    { title: 'Workflow Engine', target: '#workflowRows', purpose: 'Metadata-driven rules guide status changes and approval-oriented work.', why: 'Finite rules are easier to review than scattered one-off automation.', action: 'Try it: approve or reject one synthetic item.' },
+    { title: 'Org Health', target: '#healthChart', purpose: 'The authenticated health view summarizes supported limits and the current user’s recent jobs.', why: 'A bounded view makes health signals useful without implying org-wide telemetry.', action: 'This chart is fictional request data, not live org health.' },
+    { title: 'Document Management', target: '#documentRows', purpose: 'The authenticated module handles Salesforce Files with an independent assigned reviewer.', why: 'Review state and uploader separation support accountable approvals.', action: 'Try it: approve or request changes for a sample label. No file is uploaded.' },
+    { title: 'Security Center', target: '#boundaries', purpose: 'Security views expose carefully scoped access and configuration posture.', why: 'Clear boundaries keep the demo honest about what is and is not monitored.', action: 'Try it: review the implemented, disabled and synthetic labels.' },
+    { title: 'AI Governance', target: '.ai-meter', purpose: 'The authenticated governance view shows provider policy, feature gates and safe fallback state.', why: 'External AI stays bounded and disabled unless deliberately configured.', action: 'No provider is connected to this public page.' },
+    { title: 'AI Assistant', target: '#aiForm', purpose: 'The assistant offers local knowledge answers and an optional guarded provider path in the authenticated app.', why: 'Useful guidance can remain available when an external provider is unavailable.', action: 'Try it: ask “How do retries work?” or “What is private?”' }
+,
+    {title:'Architecture',target:'[data-arch=apex]',purpose:'Follow the authenticated request path.',why:'Separate policy from display logic.',action:'Choose a diagram stage to see its responsibility.'},
+    {title:'Tour complete',target:'#resetDemo',purpose:'Your examples stay in this browser.',why:'Reset returns the lab to its initial state.',action:'Reset the sample or finish to keep your changes.'}
+  ];
+  const storage = {
+    read() { try { return localStorage.getItem(preferenceKey); } catch { return null; } },
+    write(value) { try { localStorage.setItem(preferenceKey, value); } catch {} }
+  };
+  const welcome = document.createElement('dialog');
+  welcome.className = 'nx-onboarding-welcome';
+  welcome.setAttribute('aria-labelledby', 'nxWelcomeTitle');
+  welcome.innerHTML = `<div class="nx-welcome-body"><span class="nx-welcome-eyebrow">NEXORA AI · PRODUCT TOUR</span><h2 id="nxWelcomeTitle">Welcome to the operations lab.</h2><p>Explore how the authenticated Salesforce workspace connects service work, controlled automation and governance. The public interactions use fictional browser-local examples.</p><div class="nx-welcome-actions"><button class="nx-tutorial-button primary" type="button" data-onboarding="start">Start tutorial</button><button class="nx-tutorial-button" type="button" data-onboarding="watch">Watch demo</button><button class="nx-tutorial-button quiet" type="button" data-onboarding="skip">Skip</button></div></div>`;
+  document.body.append(welcome);
+  const spotlight = document.createElement('div');
+  spotlight.className = 'nx-tutorial-spotlight';
+  spotlight.setAttribute('aria-hidden', 'true');
+  spotlight.hidden = true;
+  document.body.append(spotlight);
+  const panel = document.createElement('aside');
+  panel.className = 'nx-tutorial-panel';
+  panel.setAttribute('role', 'dialog');
+  panel.setAttribute('aria-modal', 'false');
+  panel.setAttribute('aria-labelledby', 'nxTutorialTitle');
+  panel.setAttribute('aria-describedby', 'nxTutorialPurpose');
+  panel.hidden = true;
+  panel.innerHTML = `<span class="nx-tutorial-kicker">GUIDED PRODUCT TOUR</span><h2 id="nxTutorialTitle"></h2><p id="nxTutorialPurpose" aria-live="polite"></p><p class="nx-tutorial-action" id="nxTutorialAction"></p><div class="nx-tutorial-meter" role="progressbar" aria-label="Tutorial progress"><span id="nxTutorialProgress"></span></div><div class="nx-tutorial-footer"><span class="nx-tutorial-count" id="nxTutorialCount"></span><div class="nx-tutorial-controls"><button class="nx-tutorial-button quiet" type="button" data-onboarding="restart">Restart</button><button class="nx-tutorial-button" type="button" data-onboarding="previous">Previous</button><button class="nx-tutorial-button" type="button" data-onboarding="skip">Skip</button><button class="nx-tutorial-button primary" type="button" data-onboarding="next">Next</button></div></div>`;
+  document.body.append(panel);
+  const nav = document.querySelector('.nav');
+  const replay = document.createElement('button');
+  replay.className = 'nx-tutorial-replay';
+  replay.id = 'replayTutorial';
+  replay.type = 'button';
+  replay.textContent = 'Replay tutorial';
+  replay.setAttribute('aria-label', 'Replay the NEXORA AI guided tutorial');
+  const watchButton = document.querySelector('#watchDemo');
+  const commandTrigger = document.createElement('button');
+  commandTrigger.className = 'nx-command-trigger';
+  commandTrigger.type = 'button';
+  commandTrigger.textContent = 'Ctrl+K';
+  commandTrigger.setAttribute('aria-label', 'Open NEXORA command palette');
+  if (nav && watchButton) {
+    nav.insertBefore(replay, watchButton);
+    nav.insertBefore(commandTrigger, watchButton);
+  }
+  const commandDialog = document.createElement('dialog');
+  commandDialog.className = 'nx-command-dialog';
+  commandDialog.setAttribute('aria-label', 'NEXORA navigation and actions');
+  commandDialog.innerHTML = `<label class="nx-command-search"><span aria-hidden="true">⌕</span><input type="search" id="nxCommandSearch" placeholder="Search sections and actions…" aria-label="Search NEXORA sections and actions"><kbd>ESC</kbd></label><div class="nx-command-list" id="nxCommandList" role="listbox" aria-label="Available actions"></div>`;
+  document.body.append(commandDialog);
+  const commands = [
+    { title: 'Open synthetic product lab', description: 'Service Desk, integration, workflow and document simulations', target: '#lab' },
+    { title: 'Go to architecture', description: 'Interactive system diagram and data flow', target: '#architecture' },
+    { title: 'Explore module scope', description: 'What the authenticated Salesforce modules implement', target: '#modules' },
+    { title: 'View the development journey', description: 'Recorded implementation milestones', target: '#journey' },
+    { title: 'Open the Service Desk example', description: 'Create or filter a fictional request', target: '#ticketForm' },
+    { title: 'Open the local AI assistant', description: 'Ask a supported synthetic product question', target: '#aiForm' },
+    { title: 'Watch the illustrated walkthrough', description: 'Lazy-loaded video with native playback controls', action: 'video' },
+    { title: 'Start the guided tutorial', description: 'Tour the modules and synthetic actions', action: 'tutorial' },
+    { title: 'Switch colour theme', description: 'Toggle the light or dark appearance', action: 'theme' },
+    { title: 'Reset synthetic demo data', description: 'Restore the initial browser-local sample set', action: 'reset' }
+  ];
+  const search = commandDialog.querySelector('#nxCommandSearch');
+  const commandList = commandDialog.querySelector('#nxCommandList');
+  function renderCommands() {
+    const query = search.value.trim().toLowerCase();
+    const matches = commands.filter(item => `${item.title} ${item.description}`.toLowerCase().includes(query));
+    commandList.replaceChildren();
+    if (!matches.length) {
+      const empty = document.createElement('p');
+      empty.className = 'nx-command-empty';
+      empty.textContent = 'No matching section or action.';
+      commandList.append(empty);
+      return;
+    }
+    matches.forEach(item => {
+      const button = document.createElement('button');
+      button.className = 'nx-command-option';
+      button.type = 'button';
+      button.setAttribute('role', 'option');
+      const label = document.createElement('span');
+      label.textContent = item.title;
+      const description = document.createElement('small');
+      description.textContent = item.description;
+      label.append(description);
+      const shortcut = document.createElement('kbd');
+      shortcut.textContent = item.action === 'video' ? 'PLAY' : item.action ? 'RUN' : 'GO';
+      button.append(label, shortcut);
+      button.addEventListener('click', () => {
+        commandDialog.close();
+        if (item.target) document.querySelector(item.target)?.scrollIntoView({ behavior: prefersReducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+        if (item.action === 'video') watchButton?.click();
+        if (item.action === 'tutorial') start(false);
+        if (item.action === 'theme') document.querySelector('#theme')?.click();
+        if (item.action === 'reset') document.querySelector('#resetDemo')?.click();
+      });
+      commandList.append(button);
+    });
+  }
+  function openCommands() {
+    search.value = '';
+    renderCommands();
+    commandDialog.showModal();
+    search.focus();
+  }
+  commandTrigger.addEventListener('click', openCommands);
+  search.addEventListener('input', renderCommands);
+  commandDialog.addEventListener('close', () => commandTrigger.focus({ preventScroll: true }));
+  window.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !panel.hidden) {
+      event.preventDefault();
+      stop('skipped');
+      return;
+    }
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+      event.preventDefault();
+      if (!commandDialog.open) openCommands();
+    }
+  });
+
+  let current = 0;
+  let activeTarget = null;
+  let scrollTimer = 0;
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function positionPanel() {
+    if (!activeTarget || panel.hidden) return;
+    const rect = activeTarget.getBoundingClientRect();
+    const targetIsLow = rect.top + rect.height / 2 > window.innerHeight * 0.55;
+    panel.style.top = targetIsLow ? '12px' : 'auto';
+    panel.style.bottom = targetIsLow ? 'auto' : 'max(18px, env(safe-area-inset-bottom))';
+  }
+  function positionSpotlight() {
+    if (!activeTarget || panel.hidden) return;
+    const rect = activeTarget.getBoundingClientRect();
+    const pad = 5;
+    spotlight.style.left = `${Math.max(4, rect.left - pad)}px`;
+    spotlight.style.top = `${Math.max(4, rect.top - pad)}px`;
+    spotlight.style.width = `${Math.max(24, Math.min(window.innerWidth - Math.max(4, rect.left - pad) - 4, rect.width + pad * 2))}px`;
+    spotlight.style.height = `${Math.max(24, Math.min(window.innerHeight - Math.max(4, rect.top - pad) - 4, rect.height + pad * 2))}px`;
+  }
+  function renderStep() {
+    const step = steps[current];
+    activeTarget = document.querySelector(step.target);
+    document.querySelector('#nxTutorialTitle').textContent = step.title;
+    document.querySelector('#nxTutorialPurpose').textContent = `${step.purpose} ${step.why}`;
+    document.querySelector('#nxTutorialAction').textContent = step.action;
+    document.querySelector('#nxTutorialCount').textContent = `Step ${current + 1} of ${steps.length}`;
+    document.querySelector('#nxTutorialProgress').style.width = `${((current + 1) / steps.length) * 100}%`;
+    panel.querySelector('[role="progressbar"]').setAttribute('aria-valuenow', String(current + 1));
+    panel.querySelector('[role="progressbar"]').setAttribute('aria-valuemax', String(steps.length));
+    panel.querySelector('[data-onboarding="previous"]').disabled = current === 0;
+    panel.querySelector('[data-onboarding="next"]').textContent = current === steps.length - 1 ? 'Finish' : 'Next';
+    panel.hidden = false;
+    spotlight.hidden = !activeTarget;
+    if (activeTarget) {
+      activeTarget.scrollIntoView({ behavior: prefersReducedMotion.matches ? 'auto' : 'smooth', block: 'center' });
+      clearTimeout(scrollTimer);
+      scrollTimer = window.setTimeout(() => { positionPanel(); positionSpotlight(); }, prefersReducedMotion.matches ? 0 : 260);
+    }
+  }
+  function start(fromWelcome = false) {
+    storage.write('started');
+    if (fromWelcome && welcome.open) welcome.close();
+    current = 0;
+    renderStep();
+    panel.querySelector('[data-onboarding="next"]').focus({ preventScroll: true });
+  }
+  function stop(status = 'complete') {
+    storage.write(status);
+    panel.hidden = true;
+    spotlight.hidden = true;
+    activeTarget = null;
+    document.querySelector('.brand')?.focus({ preventScroll: true });
+  }
+  welcome.addEventListener('click', event => {
+    const action = event.target.closest('[data-onboarding]')?.dataset.onboarding;
+    if (action === 'start') start(true);
+    if (action === 'skip') { welcome.close(); storage.write('skipped'); }
+    if (action === 'watch') {
+      welcome.close();
+      storage.write('watched');
+      document.querySelector('#watchDemo')?.click();
+    }
+  });
+  panel.addEventListener('click', event => {
+    const action = event.target.closest('[data-onboarding]')?.dataset.onboarding;
+    if (action === 'restart') { current = 0; renderStep(); }
+    if (action === 'previous' && current > 0) { current -= 1; renderStep(); }
+    if (action === 'next') {
+      if (current === steps.length - 1) stop('complete');
+      else { current += 1; renderStep(); }
+    }
+    if (action === 'skip') stop('skipped');
+  });
+  panel.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); stop('skipped'); }
+    if (event.key === 'ArrowRight' && current < steps.length - 1) { current += 1; renderStep(); panel.querySelector('[data-onboarding="next"]').focus({ preventScroll: true }); }
+    if (event.key === 'ArrowLeft' && current > 0) { current -= 1; renderStep(); panel.querySelector('[data-onboarding="previous"]').focus({ preventScroll: true }); }
+  });
+  replay.addEventListener('click', () => start(false));
+  window.addEventListener('resize', () => { positionPanel(); positionSpotlight(); }, { passive: true });
+  window.addEventListener('scroll', () => { if (!panel.hidden) { positionPanel(); positionSpotlight(); } }, { passive: true, capture: true });
+  welcome.addEventListener('cancel',()=>storage.write('skipped'));
+  search.addEventListener('keydown',e=>{if(e.key==='Enter')commandList.querySelector('button')?.click()});
+  const menu=document.createElement('details');
+  menu.className='nx-menu';
+  menu.innerHTML='<summary>Explore</summary><nav aria-label="Product modules"></nav>';
+  document.querySelector('.top-inner').append(menu);
+  for(const step of steps){
+    const button=document.createElement('button');
+    button.textContent=step.title;
+    button.onclick=()=>{menu.open=false;document.querySelector(step.target)?.scrollIntoView({block:'center'})};
+    menu.querySelector('nav').append(button);
+  }
+  for(const control of [replay,commandTrigger,watchButton,document.querySelector('#theme')]){
+    const b=document.createElement('button');b.textContent=control===replay?'Start Guided Tour':control===commandTrigger?'Search':control===watchButton?'Watch Demo':'Switch theme';
+    b.onclick=()=>{menu.open=false;control.click()};menu.querySelector('nav').append(b);
+  }
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false});
+  const orb=document.createElement('button');
+  orb.className='nx-orb';orb.textContent='AI';orb.setAttribute('aria-label','Ask local assistant');
+  orb.onclick=()=>{document.querySelector('#aiQuestion').focus();document.querySelector('#aiForm').scrollIntoView({block:'center'})};
+  document.body.append(orb);
+  if (!storage.read()) welcome.showModal();
+})();
+</script>
 </body>
 </html>
+
+
+

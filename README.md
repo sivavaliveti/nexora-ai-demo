@@ -1,15 +1,37 @@
-# NEXORA AI public demonstration
+![NEXORA AI](banner.svg)
 
-A synthetic, login-free interface preview with a local-only assistant, responsive layout, theme control, animated wallpaper, and reduced-motion support.
+﻿# NEXORA AI public demonstration
+
+A synthetic, login-free product experience with a local-only assistant, responsive layout, light/dark theme, animated technical wallpaper, and reduced-motion support.
+
+The first-visit tutorial guides visitors through the Command Center story and synthetic Service Desk, Integration Hub, Workflow Engine, Org Health, Document Management, Security Center, AI Governance, and assistant examples. Replay is available from the navigation. `Ctrl+K` opens a local command palette.
+
+The Watch Demo popup presents `NEXORA_AI_Demo_English.mp4` as an illustrated project walkthrough. It lazy-loads on open and uses native playback and fullscreen controls.
 
 Live demo: https://sivavaliveti.github.io/nexora-ai-demo/
 
-This repository contains only the static demo, this README, and the GitHub Pages workflow. It contains no Salesforce source code, org URLs or data, credentials, or external AI connection. All sample content is synthetic.
+The Salesforce source release candidate is being prepared separately and remains unpublished pending owner approval.
+
+This repository contains only the static demo, local assets, this README, and the GitHub Pages workflow. The workflow publishes the root page and the reviewed assets. It does not include Salesforce source code, org URLs or data, credentials, or an external AI connection.
 
 ## Local preview
 
-Open `index.html` in a modern browser. Assistant responses are deterministic local examples and make no external calls.
+Open `index.html` in a modern browser. All sample content is synthetic and the assistant responses are deterministic local examples.
 
 ## Hosting
 
-GitHub Pages deploys `index.html` through `.github/workflows/pages.yml`. No secrets or paid services are required.
+GitHub Pages deploys the root `index.html` through `.github/workflows/pages.yml`. No secrets or paid services are required.
+
+## From intake to review
+
+[Try the lab](https://sivavaliveti.github.io/nexora-ai-demo/#lab) ? [Architecture](https://sivavaliveti.github.io/nexora-ai-demo/#architecture) ? [Watch the walkthrough](https://sivavaliveti.github.io/nexora-ai-demo/assets/NEXORA_AI_Demo_English.mp4)
+
+Disconnected queues make ownership and failed deliveries hard to follow. Create a fictional ticket, change its status, retry a delivery and review a document. Reset restores the seed data.
+
+```mermaid
+flowchart LR
+  Operator --> Lab --> Simulation --> BrowserStorage
+  Lab --> LocalAnswers
+```
+
+The video loads on demand. Canvas animation pauses in hidden tabs. The simulation has no shared backend or live delivery. The authenticated project passed 32 scoped Apex methods and 28 Jest tests. Browser checks cover selected synthetic flows.
