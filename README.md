@@ -24,7 +24,7 @@ GitHub Pages deploys the root `index.html` through `.github/workflows/pages.yml`
 
 ## From intake to review
 
-[Try the lab](https://sivavaliveti.github.io/nexora-ai-demo/#lab) ? [Architecture](https://sivavaliveti.github.io/nexora-ai-demo/#architecture) ? [Watch the walkthrough](https://sivavaliveti.github.io/nexora-ai-demo/assets/NEXORA_AI_Demo_English.mp4)
+[Try the lab](https://sivavaliveti.github.io/nexora-ai-demo/#lab) | [Architecture](https://sivavaliveti.github.io/nexora-ai-demo/#architecture) | [Watch the walkthrough](https://sivavaliveti.github.io/nexora-ai-demo/assets/NEXORA_AI_Demo_English.mp4)
 
 Disconnected queues make ownership and failed deliveries hard to follow. Create a fictional ticket, change its status, retry a delivery and review a document. Reset restores the seed data.
 
