@@ -1,10 +1,11 @@
-name: Deploy static synthetic demo to GitHub Pages
+name: Deploy static demo to GitHub Pages
 
 on:
   push:
     branches: [main]
     paths:
       - index.html
+      - assets/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -26,8 +27,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Stage static demo only
-        run: mkdir public && cp index.html public/index.html
+      - name: Stage the public demo and its walkthrough only
+        run: |
+          mkdir -p public/assets
+          cp index.html public/index.html
+          cp assets/NEXORA_AI_Demo_English.mp4 public/assets/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
