@@ -44,3 +44,5 @@ The video loads on demand. Canvas animation pauses in hidden tabs. The simulatio
 Scoped NEXORA coverage reached 840 of 881 executable Apex lines (95.35%).
 
 [Salesforce source and test evidence](https://github.com/sivavaliveti/nexora-ai-salesforce)
+
+[Public Salesforce Visualforce showcase](https://vsinnovations-dev-ed.develop.my.salesforce-sites.com/nexora)
