@@ -1,5 +1,10 @@
 ![NEXORA AI](banner.svg)
 
+**VS Innovations**  
+Engineering Intelligent Business Solutions  
+Personal portfolio brand of [Valiveti Sivaiah Chowdary](https://github.com/sivavaliveti), Salesforce Developer.  
+Independent Personal Portfolio Project
+
 ﻿# NEXORA AI public demonstration
 
 A synthetic, login-free product experience with a local-only assistant, responsive layout, light/dark theme, animated technical wallpaper, and reduced-motion support.
@@ -34,4 +39,6 @@ flowchart LR
   Lab --> LocalAnswers
 ```
 
-The video loads on demand. Canvas animation pauses in hidden tabs. The simulation has no shared backend or live delivery. The authenticated project passed 32 scoped Apex methods and 28 Jest tests. Browser checks cover selected synthetic flows.
+The video loads on demand. Canvas animation pauses in hidden tabs. The simulation has no shared backend or live delivery. The VS Innovations release validation passed 39 scoped Apex tests and 29 Jest tests. Browser checks cover selected synthetic flows.
+
+Scoped NEXORA coverage reached 840 of 881 executable Apex lines (95.35%).
